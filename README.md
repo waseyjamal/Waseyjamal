@@ -1,16 +1,94 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**waseyjamal/Waseyjamal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Wasey Jamal
 
-Here are some ideas to get you started:
+**Software Engineer | Mobile Application Developer | Flutter Developer**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Portfolio](https://img.shields.io/badge/Portfolio-waseyjamal.github.io-blue?style=flat-square)](https://waseyjamal.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wasey%20Jamal-blue?logo=linkedin&style=flat-square)](https://www.linkedin.com/in/wasey-jamal-472996253?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+[![Email](https://img.shields.io/badge/Email-waseyjamal000@gmail.com-red?style=flat-square)](mailto:waseyjamal000@gmail.com)
+
+</div>
+
+---
+
+## 🚀 About Me
+
+Enthusiastic Computer Science Engineering student specializing in mobile application development with **Flutter**. Passionate about building scalable, efficient apps and solving real-world problems. Strong team player, critical thinker, and quick learner.
+
+---
+
+## 🧑‍💻 Skills & Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+
+**Other:**  
+- RESTful APIs, Razorpay SDK  
+- Firebase Cloud Functions, Hive, SQLite, GetStorage  
+- Git, GitHub, Postman, Thunder Client
+
+**Soft Skills:**  
+Critical Thinking • Multitasking • Time Management • Team Work • Leadership • Adaptability
+
+---
+
+## 🏆 Internship Experience
+
+**Application Development Intern — Softflew Training Institute**  
+_Nov 2024 – May 2025_
+
+- 🛒 Developed a full-featured eCommerce mobile app in Flutter for customers and owners.
+- 🔗 Integrated RESTful APIs for 99% crash-free sessions.
+- 🔒 Enhanced app security and local data storage using Hive/SQLite.
+- 📊 Built an admin analytics panel with interactive charts.
+- ☁️ Secured backend with Firebase Cloud Functions & role-based workflows.
+
+---
+
+## 📱 Projects
+
+**E-Commerce Mobile App (Flutter, GetX)**  
+- Firebase Auth, Firestore & Storage  
+- Product catalogue, cart, order tracking, payments (Razorpay)  
+- Offline support with local caching (GetStorage)
+
+---
+
+## 🎓 Education
+
+- **B.Tech, Computer Science Engineering**  
+  Dr. A. P. J. Abdul Kalam Technical University, Lucknow (Expected 2025)
+- **Intermediate (2020)** & **High School (2018)**  
+  Ziauddin Khan Memorial Senior Secondary School, Azamgarh
+
+---
+
+## 📜 Certifications
+
+- Certificate in Application Development — Softflew Training Institute
+
+---
+
+## 🌟 Activities
+
+- Attended seminar on Cryptography
+- Participated in Cyber Security Awareness Program
+- Web Wonder Competition (College)
+
+---
+
+## 🌐 Languages
+
+- Hindi (Fluent) | English (Fluent)
+
+---
+
+> **Feel free to reach out via [Email](mailto:waseyjamal000@gmail.com), [LinkedIn](https://www.linkedin.com/in/wasey-jamal-472996253?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app), or check out my [Portfolio](https://waseyjamal.github.io)!**
