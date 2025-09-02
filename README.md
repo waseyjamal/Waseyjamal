@@ -30,10 +30,16 @@ Enthusiastic Computer Science Engineering student specializing in mobile applica
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 </p>
 
-**Other:**  
-- RESTful APIs, Razorpay SDK  
-- Firebase Cloud Functions, Hive, SQLite, GetStorage  
-- Git, GitHub, Postman, Thunder Client
+<p align="center">
+  <img src="https://img.shields.io/badge/RESTful%20API-16A085?style=for-the-badge&logo=fastapi&logoColor=white" alt="RESTful API"/>
+  <img src="https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge&logo=razorpay&logoColor=white" alt="Razorpay"/>
+  <img src="https://img.shields.io/badge/Firebase%20Cloud%20Functions-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase Cloud Functions"/>
+ src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/GetStorage-008080?style=for-the-badge" alt="GetStorage"/>
+  <img src="https://img.shields.io/badge/Git-FA7343?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/Thunder%20Client-2581C4?style=for-the-badge" alt="Thunder Client"/>
+</p>
 
 **Soft Skills:**  
 Critical Thinking • Multitasking • Time Management • Team Work • Leadership • Adaptability
