@@ -6,9 +6,11 @@ Solo developer from Varanasi, India. I build production systems — not tutorial
 
 ### DramaHub — OTT Streaming Platform
 - 📦 7,000+ downloads on Google Play Store
-- 👥 3,500+ daily active users
+- 👥 3,000+ daily active users
 - 💥 Sub-1% crash rate
 - 💰 ₹0/month infrastructure cost
+- 🔒 Private GitHub repo + Cloudflare Worker authenticated CDN
+- 📬 Real-time user feedback via Telegram Bot API
 - 🏗️ GitHub as database + Cloudflare Workers CDN + remote-controlled admin panel
 - [Play Store](https://play.google.com/store/apps/details?id=com.dramahub.drama_hub) | [App Repo](https://github.com/waseyjamal/dramahub) | [Admin Panel](https://github.com/waseyjamal/dramahub-admin)
 
