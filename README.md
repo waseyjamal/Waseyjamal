@@ -5,7 +5,7 @@ Solo developer from Varanasi, India. I build production systems — not tutorial
 ## 🚀 Live Projects
 
 ### DramaHub — OTT Streaming Platform
-- 📦 7,000+ downloads on Google Play Store
+- 📦 10,000+ downloads on Google Play Store
 - 👥 3,000+ daily active users
 - 💥 Sub-1% crash rate
 - 💰 ₹0/month infrastructure cost
