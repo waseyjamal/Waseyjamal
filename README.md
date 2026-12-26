@@ -5,7 +5,7 @@ Lucknow, India | Open to relocation
 
 I launch and run Flutter apps and web products. My main app, DramaHub, has 50K+ downloads and up to 1,200 daily active users.
 
-**How I work:** the projects below are built with AI coding agents (Claude Code). I plan each product, approve the architecture, test it and manage the release.
+**How I work:** the projects below are built with AI coding agents. I plan each product, approve the architecture, test it and manage the release.
 
 ## Live projects
 
